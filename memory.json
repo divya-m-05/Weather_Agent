@@ -1,0 +1,40 @@
+[
+    {
+        "role": "user",
+        "content": "what is the weather in coimbatore"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": "User asks: \"what is the weather in coimbatore\". We need to use get_weather tool.",
+        "tool_calls": [
+            {
+                "type": "function",
+                "index": 0,
+                "id": "call_8B02DBD8486B408EA0692E8D",
+                "function": {
+                    "name": "get_weather",
+                    "arguments": "{\"city\":\"Coimbatore\"}"
+                }
+            }
+        ],
+        "reasoning_details": [
+            {
+                "type": "reasoning.text",
+                "text": "User asks: \"what is the weather in coimbatore\". We need to use get_weather tool.",
+                "format": "unknown",
+                "index": 0
+            }
+        ]
+    },
+    {
+        "role": "tool",
+        "tool_call_id": "call_8B02DBD8486B408EA0692E8D",
+        "content": "{\"city\": \"Coimbatore\", \"country\": \"IN\", \"temperature\": 24.13, \"feels_like\": 24.74, \"humidity\": 82, \"wind_speed\": 5.12, \"condition\": \"broken clouds\"}"
+    },
+    {
+        "role": "assistant",
+        "content": "\ud83c\udf24 **Weather in Coimbatore**  \n- **Temperature:** 24.1\u202f\u00b0C (feels like 24.7\u202f\u00b0C)  \n- **Condition:** Broken clouds \u2013 a mostly clear sky with a few clouds.  \n- **Humidity:** 82\u202f% \u2013 a bit muggy, so it can feel warmer than the actual temperature.  \n- **Wind:** 5.1\u202fkm/h \u2013 light breeze.  \n\n**Tip:** A light jacket or a scarf might be handy if you\u2019re sensitive to humidity, but otherwise it\u2019s a pleasant day for walks or outdoor plans. Let me know if you need weather info for another city or for a different date!"
+    }
+]
